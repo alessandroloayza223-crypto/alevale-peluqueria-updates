@@ -1,0 +1,11 @@
+{
+  "licenses": [
+    {
+      "key": "ALEVALE-DEMO-001",
+      "product_code": "alevale-peluqueria",
+      "status": "active",
+      "expires_at": "2099-12-31",
+      "customer_name": "Demo"
+    }
+  ]
+}
